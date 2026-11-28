@@ -23,7 +23,7 @@
 
 ### Способ 1: Скачать готовый бинарник (рекомендуется)
 
-1. Перейди в раздел **[Releases](https://github.com/tklljaeden/tg-proxy.killajeden/releases)**.
+1. Перейди в раздел **[Releases](https://github.com/k1lljaeden/tg-proxy.killajeden/releases/tag/v2.0.0)**.
 2. Скачай архив с последней версией.
 3. Распакуй в любую папку.
 4. Запусти `KilljaedenProxy.bat`.
