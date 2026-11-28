@@ -26,7 +26,7 @@
 1. Перейди в раздел **[Releases](https://github.com/k1lljaeden/tg-proxy.killajeden/releases/tag/v2.0.0)**.
 2. Скачай архив с последней версией.
 3. Распакуй в любую папку.
-4. Запусти `KilljaedenProxy.bat`.
+4. Запусти `KilljaedenProxy.exe`.
 
 ### Способ 2: Собрать из исходников (для разработчиков)
 
