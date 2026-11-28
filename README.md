@@ -25,7 +25,7 @@
 
 ### Способ 1: Скачать готовую программу (рекомендуется)
 
-1. Перейди в раздел **[Releases](https://github.com/k1lijaeden/tg-proxy.killjaeden/releases/latest)**.
+1. Перейди в раздел **[Releases](https://github.com/k1lljaeden/tg-proxy.killajeden/releases/tag/v2.0.0)**.
 2. Скачай архив `Killjaeden_Proxy_v2.0.zip` из последнего релиза.
 3. Распакуй архив в любую удобную папку.
 4. Запусти исполняемый файл `.exe`.
